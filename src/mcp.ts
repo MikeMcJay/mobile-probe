@@ -6,6 +6,7 @@ import { diffImageBuffers } from './diff/frame-diff.js';
 import { compactUiDiff } from './diff/ui-diff.js';
 import { listAllDevices } from './drivers/index.js';
 import { ProbeSession } from './session.js';
+import { VERSION } from './version.js';
 
 const rectSchema = z
   .object({
@@ -20,7 +21,7 @@ export async function startMcpServer(): Promise<void> {
   const session = new ProbeSession();
   const server = new McpServer({
     name: 'mobile-probe',
-    version: '0.1.0',
+    version: VERSION,
   });
 
   server.tool(

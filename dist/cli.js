@@ -5,11 +5,12 @@ import { diffImageBuffers } from './diff/frame-diff.js';
 import { listAllDevices } from './drivers/index.js';
 import { startMcpServer } from './mcp.js';
 import { ProbeSession } from './session.js';
+import { VERSION } from './version.js';
 const program = new Command();
 program
     .name('mprobe')
     .description('Low-token, low-latency UI diff & motion tool for Android and iOS (CLI + MCP).')
-    .version('0.1.0');
+    .version(VERSION);
 program
     .command('devices')
     .description('List connected Android & iOS devices')

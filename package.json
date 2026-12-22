@@ -14,7 +14,8 @@
   "description": "Low-token, low-latency UI diff and motion verification tool (CLI + MCP) for Android & iOS emulators and physical devices.",
   "type": "module",
   "bin": {
-    "mprobe": "./dist/cli.js"
+    "mprobe": "./dist/cli.js",
+    "mobile-probe": "./dist/cli.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
