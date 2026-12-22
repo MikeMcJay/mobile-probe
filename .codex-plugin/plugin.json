@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.json",
+  "name": "mobile-probe",
+  "version": "0.3.0",
+  "description": "Low-token, low-latency UI diff and motion verification tool (CLI + MCP) for Android and iOS emulators, simulators, and physical devices.",
+  "author": "MikeMcJay",
+  "homepage": "https://github.com/MikeMcJay/mobile-probe#readme",
+  "repository": "https://github.com/MikeMcJay/mobile-probe.git",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Mobile Probe",
+        "shortDescription": "Low-token UI diffs and motion verification for Android & iOS."
+      }
+    }
+  }
+}

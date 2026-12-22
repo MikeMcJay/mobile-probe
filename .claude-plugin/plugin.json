@@ -1,0 +1,9 @@
+{
+  "name": "mobile-probe",
+  "displayName": "Mobile Probe",
+  "version": "0.3.0",
+  "description": "Low-token, low-latency UI diff and motion verification tool (CLI + MCP) for Android and iOS emulators, simulators, and physical devices.",
+  "author": "MikeMcJay",
+  "homepage": "https://github.com/MikeMcJay/mobile-probe#readme",
+  "repository": "https://github.com/MikeMcJay/mobile-probe.git"
+}

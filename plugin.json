@@ -1,0 +1,18 @@
+{
+  "name": "mobile-probe",
+  "displayName": "Mobile Probe",
+  "version": "0.3.0",
+  "description": "Low-token, low-latency UI diff and motion verification tool (CLI + MCP) for Android and iOS emulators, simulators, and physical devices.",
+  "author": "MikeMcJay",
+  "homepage": "https://github.com/MikeMcJay/mobile-probe#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MikeMcJay/mobile-probe.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "List connected Android and iOS devices and snapshot the active screen",
+    "Swipe left on the map region and verify whether it actually panned",
+    "Tap the search button and summarize only the UI elements that changed"
+  ]
+}

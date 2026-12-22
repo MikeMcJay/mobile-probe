@@ -1,0 +1,74 @@
+{
+  "name": "mobile-probe",
+  "version": "0.3.0",
+  "license": "MIT",
+  "author": "MikeMcJay",
+  "homepage": "https://github.com/MikeMcJay/mobile-probe#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MikeMcJay/mobile-probe.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MikeMcJay/mobile-probe/issues"
+  },
+  "description": "Low-token, low-latency UI diff and motion verification tool (CLI + MCP) for Android & iOS emulators and physical devices.",
+  "type": "module",
+  "bin": {
+    "mprobe": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsc -p tsconfig.build.json --watch",
+    "test": "npm run build && tsc --noEmit && node --test dist-test/test/*.test.js",
+    "pretest": "tsc --outDir dist-test",
+    "mcp": "node dist/cli.js mcp",
+    "cli": "node dist/cli.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "commander": "^13.1.0",
+    "fast-xml-parser": "^5.2.3",
+    "sharp": "^0.34.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "mobile-testing",
+    "ui-testing",
+    "android",
+    "ios",
+    "adb",
+    "simctl",
+    "webdriveragent",
+    "ui-diff",
+    "motion-detection"
+  ],
+  "files": [
+    "dist",
+    "skills",
+    "assets",
+    "plugin.json",
+    "mcp_config.json",
+    "mcp.json",
+    ".mcp.json",
+    ".claude-plugin",
+    ".codex-plugin",
+    "README.md",
+    "LICENSE"
+  ]
+}
